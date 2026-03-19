@@ -1,0 +1,177 @@
+<style>
+.agents{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.agent-card{
+background:rgba(0,0,0,0.6);
+padding:15px;
+border-radius:10px;
+width:200px;
+}
+
+.agent-card img{
+width:100%;
+border-radius:10px;
+}
+
+.maps{
+background:rgba(0,0,0,0.6);
+max-width:800px;
+margin:50px auto;
+padding:20px;
+border-radius:10px;
+}
+
+.stats{
+background:rgba(0,0,0,0.6);
+max-width:800px;
+margin:50px auto;
+padding:20px;
+border-radius:10px;
+}
+
+.stats ul{
+list-style:none;
+padding:0;
+}
+body{
+font-family:Arial;
+color:white;
+text-align:center;
+margin:0;
+}
+
+/* Blurry background */
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-image:url("valorant-bg.png");
+background-size:cover;
+background-position:center;
+filter:blur(8px);
+z-index:-2;
+}
+
+/* Dark overlay */
+body::after{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45); /* adjust darkness here */
+z-index:-1;
+}
+
+h1{
+color:#ff4655;
+}
+
+.menu{
+margin-top:50px;
+}
+
+button{
+padding:15px 30px;
+margin:10px;
+font-size:18px;
+background:#ff4655;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:8px;
+}
+
+button:hover{
+background:#ff2a3d;
+}
+
+.about{
+max-width:800px;
+margin:60px auto;
+padding:20px;
+background:rgba(0,0,0,0.6);
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Valorant Fan Website</h1>
+<p>Welcome to the Valorant information page</p>
+
+<div class="menu">
+<a href="agents.html"><button>Agents</button></a>
+<a href="weapons.html"><button>Weapons</button></a>
+<a href="maps.html"><button>Maps</button></a>
+</div>
+
+<div class="about">
+<h2>About Valorant</h2>
+<p>
+Valorant is a tactical 5v5 shooter where players use unique agents and abilities
+to win strategic rounds.
+</p>
+<h2>Popular Agents</h2>
+
+<div class="agents">
+
+<div class="agent-card">
+<img src="jett.png">
+<h3>Jett</h3>
+<p>Fast duelist with incredible mobility.</p>
+</div>
+
+<div class="agent-card">
+<img src="reyna.png">
+<h3>Reyna</h3>
+<p>A powerful duelist that dominates in fights.</p>
+</div>
+
+<div class="agent-card">
+<img src="sage.png">
+<h3>Sage</h3>
+<p>Support agent that heals and revives teammates.</p>
+</div>
+
+</div>
+
+
+<div class="maps">
+<h2>Popular Maps</h2>
+<ul>
+<li>Ascent</li>
+<li>Bind</li>
+<li>Haven</li>
+<li>Lotus</li>
+<li>Split</li>
+</ul>
+</div>
+
+
+<div class="stats">
+<h2>Game Statistics</h2>
+<ul>
+<li>Release Year: 2020</li>
+<li>Game Mode: 5v5 Tactical Shooter</li>
+<li>Total Agents: 20+</li>
+<li>Average Match Length: 30–40 minutes</li>
+<li>Developer: Riot Games</li>
+</ul>
+</div>
+</div>
+
+</body>
+</html>
